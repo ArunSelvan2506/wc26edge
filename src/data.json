@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-11-29T14:57:25.185Z",
+ "updated": "2026-11-29T22:02:18.594Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -6490,7 +6490,7 @@
     ]
    }
   ],
-  "updated": "2026-11-29T14:57:22.196Z",
+  "updated": "2026-11-29T22:02:14.161Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6498,10 +6498,11 @@
    "Andrea Kimi Antonelli": {
     "r": 100,
     "team": "Mercedes",
-    "pts": 402,
+    "pts": 427,
     "pos": 1,
-    "wins": 9,
+    "wins": 10,
     "form": [
+     "1",
      "4",
      "5",
      "3",
@@ -6509,51 +6510,55 @@
     ]
    },
    "Max Verstappen": {
-    "r": 88,
+    "r": 87,
     "team": "Red Bull",
-    "pts": 304,
+    "pts": 316,
     "pos": 2,
     "wins": 4,
     "form": [
+     "4",
      "1",
      "2",
      "1",
      "3"
     ]
    },
-   "Lewis Hamilton": {
-    "r": 83,
-    "team": "Ferrari",
-    "pts": 267,
-    "pos": 3,
-    "wins": 1,
-    "form": [
-     "7",
-     "9",
-     "2",
-     "4"
-    ]
-   },
    "George Russell": {
     "r": 83,
     "team": "Mercedes",
-    "pts": 264,
-    "pos": 4,
+    "pts": 282,
+    "pos": 3,
     "wins": 3,
     "form": [
+     "2",
      "9",
      "4",
      "6",
      "8"
     ]
    },
+   "Lewis Hamilton": {
+    "r": 82,
+    "team": "Ferrari",
+    "pts": 275,
+    "pos": 4,
+    "wins": 1,
+    "form": [
+     "6",
+     "7",
+     "9",
+     "2",
+     "4"
+    ]
+   },
    "Lando Norris": {
-    "r": 83,
+    "r": 82,
     "team": "McLaren",
-    "pts": 264,
+    "pts": 274,
     "pos": 5,
     "wins": 3,
     "form": [
+     "5",
      "2",
      "1",
      "5",
@@ -6561,12 +6566,13 @@
     ]
    },
    "Charles Leclerc": {
-    "r": 81,
+    "r": 80,
     "team": "Ferrari",
-    "pts": 250,
+    "pts": 256,
     "pos": 6,
     "wins": 1,
     "form": [
+     "7",
      "10",
      "8",
      "4",
@@ -6576,10 +6582,11 @@
    "Oscar Piastri": {
     "r": 71,
     "team": "McLaren",
-    "pts": 167,
+    "pts": 182,
     "pos": 7,
     "wins": 0,
     "form": [
+     "3",
      "3",
      "6",
      "13",
@@ -6589,10 +6596,11 @@
    "Isack Hadjar": {
     "r": 65,
     "team": "Red Bull",
-    "pts": 122,
+    "pts": 126,
     "pos": 8,
     "wins": 0,
     "form": [
+     "8",
      "15",
      "3",
      "9",
@@ -6602,10 +6610,11 @@
    "Liam Lawson": {
     "r": 61,
     "team": "RB F1 Team",
-    "pts": 89,
+    "pts": 91,
     "pos": 9,
     "wins": 0,
     "form": [
+     "9",
      "14",
      "7",
      "7",
@@ -6619,6 +6628,7 @@
     "pos": 10,
     "wins": 0,
     "form": [
+     "14",
      "5",
      "14",
      "17",
@@ -6626,12 +6636,13 @@
     ]
    },
    "Arvid Lindblad": {
-    "r": 55,
+    "r": 54,
     "team": "RB F1 Team",
     "pts": 38,
     "pos": 11,
     "wins": 0,
     "form": [
+     "R",
      "R",
      "11",
      "R",
@@ -6645,6 +6656,7 @@
     "pos": 12,
     "wins": 0,
     "form": [
+     "13",
      "6",
      "13",
      "15",
@@ -6658,6 +6670,7 @@
     "pos": 13,
     "wins": 0,
     "form": [
+     "11",
      "13",
      "17",
      "R",
@@ -6667,10 +6680,11 @@
    "Gabriel Bortoleto": {
     "r": 52,
     "team": "Audi",
-    "pts": 14,
+    "pts": 15,
     "pos": 14,
     "wins": 0,
     "form": [
+     "10",
      "12",
      "16",
      "8",
@@ -6684,6 +6698,7 @@
     "pos": 15,
     "wins": 0,
     "form": [
+     "12",
      "11",
      "10",
      "14",
@@ -6697,6 +6712,7 @@
     "pos": 16,
     "wins": 0,
     "form": [
+     "15",
      "8",
      "19",
      "12",
@@ -6720,6 +6736,7 @@
     "pos": 18,
     "wins": 0,
     "form": [
+     "R",
      "19",
      "12",
      "R",
@@ -6733,6 +6750,7 @@
     "pos": 19,
     "wins": 0,
     "form": [
+     "17",
      "W",
      "15",
      "11",
@@ -6764,6 +6782,7 @@
     "pos": 22,
     "wins": 0,
     "form": [
+     "R",
      "17",
      "R",
      "R",
@@ -6777,6 +6796,7 @@
     "pos": 23,
     "wins": 0,
     "form": [
+     "19",
      "18",
      "W",
      "R",
@@ -6790,6 +6810,7 @@
     "pos": 24,
     "wins": 0,
     "form": [
+     "18",
      "R",
      "18",
      "16",
@@ -6804,19 +6825,20 @@
     "wins": 0,
     "form": [
      "16",
+     "16",
      "20"
     ]
    }
   },
   "event": {
-   "date": "Sun 29 Nov (IST)",
-   "utc": 1795968000000,
-   "series": "Qatar Grand Prix · Lusail",
+   "date": "Sun 6 Dec (IST)",
+   "utc": 1796562000000,
+   "series": "Abu Dhabi Grand Prix · Abu Dhabi",
    "field": [
     "Andrea Kimi Antonelli",
     "Max Verstappen",
-    "Lewis Hamilton",
     "George Russell",
+    "Lewis Hamilton",
     "Lando Norris",
     "Charles Leclerc",
     "Oscar Piastri",
@@ -6828,7 +6850,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-11-29T14:57:25.185Z"
+  "updated": "2026-11-29T22:02:18.594Z"
  },
  "SQUADS": {
   "mexico": [
