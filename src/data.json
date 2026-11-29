@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-11-29T05:18:45.874Z",
+ "updated": "2026-11-29T14:57:25.185Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Sun 29 Nov (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "7c8aa4bc-2b41-4d9b-973a-c9eb42820e0c",
-      "teams": "Australia vs England",
-      "t1": "Australia",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "England tour of Australia, 2026",
-      "ist": "1:45pm",
-      "utc": 1795940100000
-     }
-    ]
-   },
    {
     "date": "Tue 1 Dec (IST)",
     "series": "International",
@@ -6507,7 +6490,7 @@
     ]
    }
   ],
-  "updated": "2026-11-29T05:18:42.660Z",
+  "updated": "2026-11-29T14:57:22.196Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6845,7 +6828,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-11-29T05:18:45.874Z"
+  "updated": "2026-11-29T14:57:25.185Z"
  },
  "SQUADS": {
   "mexico": [
