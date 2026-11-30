@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-11-29T22:02:18.594Z",
+ "updated": "2026-11-30T14:50:56.742Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5887,6 +5887,23 @@
       "venue": "Bangladesh tour of South Africa, 2026",
       "ist": "5:00pm",
       "utc": 1796383800000
+     }
+    ]
+   },
+   {
+    "date": "Mon 7 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "38f103b0-9109-48a2-8dbd-1191b8a1ffb6",
+      "teams": "Bangladesh vs South Africa",
+      "t1": "Bangladesh",
+      "t2": "South Africa",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Bangladesh tour of South Africa, 2026",
+      "ist": "5:00pm",
+      "utc": 1796643000000
      }
     ]
    },
@@ -6490,7 +6507,7 @@
     ]
    }
   ],
-  "updated": "2026-11-29T22:02:14.161Z",
+  "updated": "2026-11-30T14:50:53.504Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6850,7 +6867,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-11-29T22:02:18.594Z"
+  "updated": "2026-11-30T14:50:56.742Z"
  },
  "SQUADS": {
   "mexico": [
