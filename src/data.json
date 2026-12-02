@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-02T01:01:37.313Z",
+ "updated": "2026-12-02T23:45:49.621Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Wed 2 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "c2978f95-2e4d-4e65-ae7e-b644f53c57e5",
-      "teams": "Australia vs England",
-      "t1": "Australia",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "England tour of Australia, 2026",
-      "ist": "1:45pm",
-      "utc": 1796199300000
-     }
-    ]
-   },
    {
     "date": "Fri 4 Dec (IST)",
     "series": "International",
@@ -5887,6 +5870,34 @@
       "venue": "Bangladesh tour of South Africa, 2026",
       "ist": "5:00pm",
       "utc": 1796643000000
+     }
+    ]
+   },
+   {
+    "date": "Wed 9 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "514bf902-7ce1-47b7-a653-8dff4166ba64",
+      "teams": "Australia vs New Zealand",
+      "t1": "Australia",
+      "t2": "New Zealand",
+      "gender": "men",
+      "format": "Test",
+      "venue": "New Zealand tour of Australia, 2026-27",
+      "ist": "7:50am",
+      "utc": 1796782800000
+     },
+     {
+      "id": "fc7f7d9f-bcb7-4877-a556-094a9057cddb",
+      "teams": "India vs South Africa",
+      "t1": "India",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "India Women tour of South Africa, 2026",
+      "ist": "1:30pm",
+      "utc": 1796803200000
      }
     ]
    },
@@ -6490,7 +6501,7 @@
     ]
    }
   ],
-  "updated": "2026-12-02T01:01:33.913Z",
+  "updated": "2026-12-02T23:45:46.169Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6850,7 +6861,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-02T01:01:37.313Z"
+  "updated": "2026-12-02T23:45:49.620Z"
  },
  "SQUADS": {
   "mexico": [
