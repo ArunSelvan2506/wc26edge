@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-03T23:27:54.602Z",
+ "updated": "2026-12-04T12:42:48.633Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5861,6 +5861,17 @@
     "series": "International",
     "matches": [
      {
+      "id": "d50ffc7b-945b-4d2e-84e3-8d8d1a8fee0b",
+      "teams": "Canada vs United Arab Emirates",
+      "t1": "Canada",
+      "t2": "United Arab Emirates",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "ist": "8:45am",
+      "utc": 1796613300000
+     },
+     {
       "id": "38f103b0-9109-48a2-8dbd-1191b8a1ffb6",
       "teams": "Bangladesh vs South Africa",
       "t1": "Bangladesh",
@@ -5878,6 +5889,17 @@
     "series": "International",
     "matches": [
      {
+      "id": "032c2fd6-3526-4ada-add3-ec06d1f76427",
+      "teams": "Pakistan vs West Indies",
+      "t1": "Pakistan",
+      "t2": "West Indies",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Pakistan Women tour of West Indies, 2026",
+      "ist": "4:00am",
+      "utc": 1796769000000
+     },
+     {
       "id": "514bf902-7ce1-47b7-a653-8dff4166ba64",
       "teams": "Australia vs New Zealand",
       "t1": "Australia",
@@ -5893,7 +5915,7 @@
       "teams": "India vs South Africa",
       "t1": "India",
       "t2": "South Africa",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "India Women tour of South Africa, 2026",
       "ist": "1:30pm",
@@ -5905,6 +5927,17 @@
     "date": "Thu 10 Dec (IST)",
     "series": "International",
     "matches": [
+     {
+      "id": "1d00e75a-133c-43b9-9c34-76497b86f2a7",
+      "teams": "Nepal vs United Arab Emirates",
+      "t1": "Nepal",
+      "t2": "United Arab Emirates",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "ist": "8:45am",
+      "utc": 1796872500000
+     },
      {
       "id": "8b181d24-0904-4e32-8018-05d6fd0d98e2",
       "teams": "Bangladesh vs New Zealand",
@@ -5930,36 +5963,19 @@
     ]
    },
    {
-    "date": "Thu 17 Dec (IST)",
+    "date": "Fri 11 Dec (IST)",
     "series": "International",
     "matches": [
      {
-      "id": "331337d2-5c24-4478-ad50-298525724c95",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
+      "id": "717fb4ed-7d62-40d5-94da-58271b76c0a9",
+      "teams": "Pakistan vs West Indies",
+      "t1": "Pakistan",
+      "t2": "West Indies",
+      "gender": "women",
       "format": "T20I",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "ist": "1:30pm",
-      "utc": 1797494400000
-     }
-    ]
-   },
-   {
-    "date": "Sat 26 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "549686c8-e049-479d-8832-a253a3438830",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "SuperSport Park, Centurion",
-      "ist": "1:30pm",
-      "utc": 1798272000000
+      "venue": "Pakistan Women tour of West Indies, 2026",
+      "ist": "4:00am",
+      "utc": 1796941800000
      }
     ]
    },
@@ -5975,17 +5991,6 @@
       "gender": "men",
       "format": "ODI",
       "venue": "Eden Gardens, Kolkata",
-      "ist": "2:00pm",
-      "utc": 1798965000000
-     },
-     {
-      "id": "ddb979ef-cd30-4152-bed2-630059d364f0",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Newlands, Cape Town",
       "ist": "2:00pm",
       "utc": 1798965000000
      }
@@ -6022,57 +6027,6 @@
       "venue": "Wankhede Stadium, Mumbai",
       "ist": "2:00pm",
       "utc": 1799483400000
-     }
-    ]
-   },
-   {
-    "date": "Sun 10 Jan (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "955738ab-91e2-4faf-bcb5-ddf65b5b926d",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Boland Park, Paarl",
-      "ist": "1:30pm",
-      "utc": 1799568000000
-     }
-    ]
-   },
-   {
-    "date": "Wed 13 Jan (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "f8ffb3ac-478d-4d4f-a40f-a694e43d7b10",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Mangaung Oval, Bloemfontein",
-      "ist": "5:00pm",
-      "utc": 1799839800000
-     }
-    ]
-   },
-   {
-    "date": "Fri 15 Jan (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "b3029b94-c82b-451b-9203-e90c64c9d1ad",
-      "teams": "South Africa vs England",
-      "t1": "South Africa",
-      "t2": "England",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Mangaung Oval, Bloemfontein",
-      "ist": "1:30pm",
-      "utc": 1800000000000
      }
     ]
    },
@@ -6215,7 +6169,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Asgiriya Stadium, Kandy",
       "ist": "10:00am",
@@ -6232,7 +6186,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Asgiriya Stadium, Kandy",
       "ist": "10:00am",
@@ -6260,7 +6214,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Asgiriya Stadium, Kandy",
       "ist": "10:00am",
@@ -6303,6 +6257,102 @@
     ]
    },
    {
+    "date": "Sun 14 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "8f15586e-6576-4890-a750-e5c14505f6b2",
+      "teams": "Australia vs New Zealand",
+      "t1": "Australia",
+      "t2": "New Zealand",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "3:00pm",
+      "utc": 1802597400000
+     },
+     {
+      "id": "44b58a94-f86c-4fbc-8efd-f1140f5345cf",
+      "teams": "India vs England",
+      "t1": "India",
+      "t2": "England",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1802613600000
+     }
+    ]
+   },
+   {
+    "date": "Mon 15 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "1f24c3fc-b1f7-4936-8b18-9abf48c9382b",
+      "teams": "South Africa vs Sri Lanka",
+      "t1": "South Africa",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "7:30pm",
+      "utc": 1802700000000
+     }
+    ]
+   },
+   {
+    "date": "Tue 16 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "2ead9a57-f719-4043-8cd5-787b21c90778",
+      "teams": "India vs New Zealand",
+      "t1": "India",
+      "t2": "New Zealand",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1802786400000
+     }
+    ]
+   },
+   {
+    "date": "Wed 17 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "9eea7c48-35d0-446c-9ff1-bf11bfab42d0",
+      "teams": "Australia vs Sri Lanka",
+      "t1": "Australia",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "7:30pm",
+      "utc": 1802872800000
+     }
+    ]
+   },
+   {
+    "date": "Thu 18 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "3216c06c-7718-47d1-8578-63e19ee9e9fc",
+      "teams": "England vs South Africa",
+      "t1": "England",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "7:30pm",
+      "utc": 1802959200000
+     }
+    ]
+   },
+   {
     "date": "Fri 19 Feb (IST)",
     "series": "International",
     "matches": [
@@ -6316,6 +6366,141 @@
       "venue": "JSCA International Stadium Complex, Ranchi",
       "ist": "9:30am",
       "utc": 1803009600000
+     },
+     {
+      "id": "6fd36197-0800-4485-a043-14ec3cb67bed",
+      "teams": "New Zealand vs Sri Lanka",
+      "t1": "New Zealand",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1803045600000
+     }
+    ]
+   },
+   {
+    "date": "Sat 20 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "1408efa9-ef4e-4b3b-ae24-d5bee69c6046",
+      "teams": "India vs South Africa",
+      "t1": "India",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "7:30pm",
+      "utc": 1803132000000
+     }
+    ]
+   },
+   {
+    "date": "Sun 21 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "366e4fc5-2098-4d0f-88a3-e64e39d04dfa",
+      "teams": "Australia vs England",
+      "t1": "Australia",
+      "t2": "England",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1803218400000
+     }
+    ]
+   },
+   {
+    "date": "Mon 22 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "fdd118f6-271c-44cf-8c07-c5dfdcee52f7",
+      "teams": "New Zealand vs South Africa",
+      "t1": "New Zealand",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "7:30pm",
+      "utc": 1803304800000
+     }
+    ]
+   },
+   {
+    "date": "Tue 23 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "e5a6be1a-f8af-4ed7-ac16-ec4673b0e6f9",
+      "teams": "England vs Sri Lanka",
+      "t1": "England",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "4:30pm",
+      "utc": 1803380400000
+     },
+     {
+      "id": "25551e1c-d3a5-4be7-a3dc-afdad1d0466c",
+      "teams": "India vs Australia",
+      "t1": "India",
+      "t2": "Australia",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1803391200000
+     }
+    ]
+   },
+   {
+    "date": "Thu 25 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "2f98511b-a22f-46cc-a08f-ee3253195376",
+      "teams": "England vs New Zealand",
+      "t1": "England",
+      "t2": "New Zealand",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "BCA Stadium, Kotambi, Vadodara",
+      "ist": "4:30pm",
+      "utc": 1803553200000
+     },
+     {
+      "id": "9af6cc29-306c-49ca-a46a-780f7f30beb7",
+      "teams": "India vs Sri Lanka",
+      "t1": "India",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1803564000000
+     }
+    ]
+   },
+   {
+    "date": "Fri 26 Feb (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "444822e4-8fb3-4c32-9103-ad6866059a64",
+      "teams": "Australia vs South Africa",
+      "t1": "Australia",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Brabourne Stadium, Mumbai",
+      "ist": "7:30pm",
+      "utc": 1803650400000
      }
     ]
    },
@@ -6345,7 +6530,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Rangiri Dambulla International Stadium, Dambulla",
       "ist": "10:00am",
@@ -6362,7 +6547,7 @@
       "teams": "Australia vs New Zealand",
       "t1": "Australia",
       "t2": "New Zealand",
-      "gender": "men",
+      "gender": "women",
       "format": "ODI",
       "venue": "Manuka Oval, Canberra",
       "ist": "9:20am",
@@ -6373,7 +6558,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Rangiri Dambulla International Stadium, Dambulla",
       "ist": "10:00am",
@@ -6390,7 +6575,7 @@
       "teams": "Australia vs New Zealand",
       "t1": "Australia",
       "t2": "New Zealand",
-      "gender": "men",
+      "gender": "women",
       "format": "ODI",
       "venue": "Junction Oval, Melbourne",
       "ist": "9:20am",
@@ -6401,7 +6586,7 @@
       "teams": "Sri Lanka vs England",
       "t1": "Sri Lanka",
       "t2": "England",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Rangiri Dambulla International Stadium, Dambulla",
       "ist": "10:00am",
@@ -6435,7 +6620,7 @@
       "teams": "Australia vs New Zealand",
       "t1": "Australia",
       "t2": "New Zealand",
-      "gender": "men",
+      "gender": "women",
       "format": "ODI",
       "venue": "Junction Oval, Melbourne",
       "ist": "4:35am",
@@ -6452,7 +6637,7 @@
       "teams": "South Africa vs Australia",
       "t1": "South Africa",
       "t2": "Australia",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Diamond Oval, Kimberley",
       "ist": "9:30pm",
@@ -6469,7 +6654,7 @@
       "teams": "South Africa vs Australia",
       "t1": "South Africa",
       "t2": "Australia",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Willowmoore Park, Benoni",
       "ist": "5:30pm",
@@ -6486,7 +6671,7 @@
       "teams": "South Africa vs Australia",
       "t1": "South Africa",
       "t2": "Australia",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "Buffalo Park, East London",
       "ist": "9:30pm",
@@ -6520,16 +6705,84 @@
       "teams": "South Africa vs Australia",
       "t1": "South Africa",
       "t2": "Australia",
-      "gender": "men",
+      "gender": "women",
       "format": "T20I",
       "venue": "St George's Park, Gqeberha",
       "ist": "1:30pm",
       "utc": 1806134400000
      }
     ]
+   },
+   {
+    "date": "Sun 28 Mar (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "c97b26ee-df82-4733-b951-68bc712523eb",
+      "teams": "Nepal vs Bangladesh",
+      "t1": "Nepal",
+      "t2": "Bangladesh",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "ist": "10:45am",
+      "utc": 1806210900000
+     }
+    ]
+   },
+   {
+    "date": "Tue 30 Mar (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "45fb0eb1-ec67-4411-b482-ff8342b6c809",
+      "teams": "Nepal vs Bangladesh",
+      "t1": "Nepal",
+      "t2": "Bangladesh",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "ist": "10:45am",
+      "utc": 1806383700000
+     }
+    ]
+   },
+   {
+    "date": "Wed 31 Mar (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "798ddc61-530d-42b8-a794-27ab79efdd22",
+      "teams": "South Africa vs Australia",
+      "t1": "South Africa",
+      "t2": "Australia",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Boland Park, Paarl",
+      "ist": "5:30pm",
+      "utc": 1806494400000
+     }
+    ]
+   },
+   {
+    "date": "Sat 3 Apr (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "a0bd230a-0980-4876-a5c7-d5a781cf82fa",
+      "teams": "South Africa vs Australia",
+      "t1": "South Africa",
+      "t2": "Australia",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Kingsmead, Durban",
+      "ist": "5:30pm",
+      "utc": 1806753600000
+     }
+    ]
    }
   ],
-  "updated": "2026-12-03T23:27:51.825Z",
+  "updated": "2026-12-04T12:42:45.743Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6889,7 +7142,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-03T23:27:54.602Z"
+  "updated": "2026-12-04T12:42:48.633Z"
  },
  "SQUADS": {
   "mexico": [
