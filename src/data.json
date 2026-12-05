@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-04T21:19:40.297Z",
+ "updated": "2026-12-05T03:17:14.585Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5959,6 +5959,23 @@
       "venue": "Pakistan Women tour of West Indies, 2026",
       "ist": "4:00am",
       "utc": 1796941800000
+     }
+    ]
+   },
+   {
+    "date": "Sat 12 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "2eeaedfb-49d6-41d6-bfd3-67313d766dfe",
+      "teams": "Canada vs Namibia",
+      "t1": "Canada",
+      "t2": "Namibia",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "ist": "8:45am",
+      "utc": 1797045300000
      }
     ]
    },
@@ -6765,7 +6782,7 @@
     ]
    }
   ],
-  "updated": "2026-12-04T21:19:36.611Z",
+  "updated": "2026-12-05T03:17:12.384Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7125,7 +7142,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-04T21:19:40.297Z"
+  "updated": "2026-12-05T03:17:14.585Z"
  },
  "SQUADS": {
   "mexico": [
