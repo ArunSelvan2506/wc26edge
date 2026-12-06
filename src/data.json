@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-05T21:05:17.630Z",
+ "updated": "2026-12-06T02:56:00.309Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5998,6 +5998,23 @@
       "venue": "Bangladesh tour of South Africa, 2026",
       "ist": "6:00pm",
       "utc": 1797078600000
+     }
+    ]
+   },
+   {
+    "date": "Sun 13 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "453fdbb7-c39f-4ea7-b6fd-bff8dbd57f2c",
+      "teams": "Pakistan vs West Indies",
+      "t1": "Pakistan",
+      "t2": "West Indies",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Pakistan Women tour of West Indies, 2026",
+      "ist": "4:00am",
+      "utc": 1797114600000
      }
     ]
    },
@@ -6804,7 +6821,7 @@
     ]
    }
   ],
-  "updated": "2026-12-05T21:05:13.610Z",
+  "updated": "2026-12-06T02:55:57.523Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7141,7 +7158,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-05T21:05:17.630Z"
+  "updated": "2026-12-06T02:56:00.309Z"
  },
  "SQUADS": {
   "mexico": [
