@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-06T02:56:00.309Z",
+ "updated": "2026-12-06T11:23:02.068Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -6015,6 +6015,17 @@
       "venue": "Pakistan Women tour of West Indies, 2026",
       "ist": "4:00am",
       "utc": 1797114600000
+     },
+     {
+      "id": "0de6bd83-084d-4141-9323-9be80ba87465",
+      "teams": "India vs Sri Lanka",
+      "t1": "India",
+      "t2": "Sri Lanka",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Sri Lanka tour of India, 2026",
+      "ist": "2:00pm",
+      "utc": 1797150600000
      }
     ]
    },
@@ -6821,7 +6832,7 @@
     ]
    }
   ],
-  "updated": "2026-12-06T02:55:57.523Z",
+  "updated": "2026-12-06T11:22:58.523Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7158,7 +7169,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-06T02:56:00.309Z"
+  "updated": "2026-12-06T11:23:02.067Z"
  },
  "SQUADS": {
   "mexico": [
