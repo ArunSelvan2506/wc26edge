@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-07T01:41:22.060Z",
+ "updated": "2026-12-07T10:55:00.140Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -6037,6 +6037,23 @@
       "venue": "Bangladesh tour of South Africa, 2026",
       "ist": "6:00pm",
       "utc": 1797165000000
+     }
+    ]
+   },
+   {
+    "date": "Mon 14 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "a79b20fd-e023-4594-bef5-f7042b3dc1b4",
+      "teams": "Canada vs Nepal",
+      "t1": "Canada",
+      "t2": "Nepal",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "ist": "8:45am",
+      "utc": 1797218100000
      }
     ]
    },
@@ -6843,7 +6860,7 @@
     ]
    }
   ],
-  "updated": "2026-12-07T01:41:18.963Z",
+  "updated": "2026-12-07T10:54:56.359Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7202,7 +7219,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-07T01:41:22.060Z"
+  "updated": "2026-12-07T10:55:00.140Z"
  },
  "SQUADS": {
   "mexico": [
