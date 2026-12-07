@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-06T11:23:02.068Z",
+ "updated": "2026-12-07T01:41:22.060Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -6026,6 +6026,17 @@
       "venue": "Sri Lanka tour of India, 2026",
       "ist": "2:00pm",
       "utc": 1797150600000
+     },
+     {
+      "id": "9b438e4d-95fa-4429-9396-a1f268bc9c20",
+      "teams": "Bangladesh vs South Africa",
+      "t1": "Bangladesh",
+      "t2": "South Africa",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Bangladesh tour of South Africa, 2026",
+      "ist": "6:00pm",
+      "utc": 1797165000000
      }
     ]
    },
@@ -6832,7 +6843,7 @@
     ]
    }
   ],
-  "updated": "2026-12-06T11:22:58.523Z",
+  "updated": "2026-12-07T01:41:18.963Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -6840,10 +6851,11 @@
    "Andrea Kimi Antonelli": {
     "r": 100,
     "team": "Mercedes",
-    "pts": 427,
+    "pts": 442,
     "pos": 1,
     "wins": 10,
     "form": [
+     "3",
      "1",
      "4",
      "5",
@@ -6851,12 +6863,13 @@
     ]
    },
    "Max Verstappen": {
-    "r": 87,
+    "r": 89,
     "team": "Red Bull",
-    "pts": 316,
+    "pts": 341,
     "pos": 2,
-    "wins": 4,
+    "wins": 5,
     "form": [
+     "1",
      "4",
      "1",
      "2",
@@ -6866,49 +6879,53 @@
    "George Russell": {
     "r": 83,
     "team": "Mercedes",
-    "pts": 282,
+    "pts": 294,
     "pos": 3,
     "wins": 3,
     "form": [
+     "4",
      "2",
      "9",
      "4",
      "6"
     ]
    },
-   "Lewis Hamilton": {
-    "r": 82,
-    "team": "Ferrari",
-    "pts": 275,
-    "pos": 4,
-    "wins": 1,
-    "form": [
-     "6",
-     "7",
-     "9",
-     "2"
-    ]
-   },
    "Lando Norris": {
     "r": 82,
     "team": "McLaren",
-    "pts": 274,
-    "pos": 5,
+    "pts": 284,
+    "pos": 4,
     "wins": 3,
     "form": [
+     "5",
      "5",
      "2",
      "1",
      "5"
     ]
    },
+   "Lewis Hamilton": {
+    "r": 82,
+    "team": "Ferrari",
+    "pts": 283,
+    "pos": 5,
+    "wins": 1,
+    "form": [
+     "6",
+     "6",
+     "7",
+     "9",
+     "2"
+    ]
+   },
    "Charles Leclerc": {
     "r": 80,
     "team": "Ferrari",
-    "pts": 256,
+    "pts": 262,
     "pos": 6,
     "wins": 1,
     "form": [
+     "7",
      "7",
      "10",
      "8",
@@ -6916,12 +6933,13 @@
     ]
    },
    "Oscar Piastri": {
-    "r": 71,
+    "r": 73,
     "team": "McLaren",
-    "pts": 182,
+    "pts": 200,
     "pos": 7,
     "wins": 0,
     "form": [
+     "2",
      "3",
      "3",
      "6",
@@ -6931,10 +6949,11 @@
    "Isack Hadjar": {
     "r": 65,
     "team": "Red Bull",
-    "pts": 126,
+    "pts": 130,
     "pos": 8,
     "wins": 0,
     "form": [
+     "8",
      "8",
      "15",
      "3",
@@ -6942,12 +6961,13 @@
     ]
    },
    "Liam Lawson": {
-    "r": 61,
+    "r": 60,
     "team": "RB F1 Team",
     "pts": 91,
     "pos": 9,
     "wins": 0,
     "form": [
+     "13",
      "9",
      "14",
      "7",
@@ -6957,10 +6977,11 @@
    "Pierre Gasly": {
     "r": 56,
     "team": "Alpine F1 Team",
-    "pts": 52,
+    "pts": 54,
     "pos": 10,
     "wins": 0,
     "form": [
+     "9",
      "14",
      "5",
      "14",
@@ -6976,6 +6997,7 @@
     "form": [
      "R",
      "R",
+     "R",
      "11",
      "R"
     ]
@@ -6987,6 +7009,7 @@
     "pos": 12,
     "wins": 0,
     "form": [
+     "11",
      "13",
      "6",
      "13",
@@ -6996,10 +7019,11 @@
    "Oliver Bearman": {
     "r": 53,
     "team": "Haas F1 Team",
-    "pts": 23,
+    "pts": 24,
     "pos": 13,
     "wins": 0,
     "form": [
+     "10",
      "11",
      "13",
      "17",
@@ -7013,6 +7037,7 @@
     "pos": 14,
     "wins": 0,
     "form": [
+     "R",
      "10",
      "12",
      "16",
@@ -7027,6 +7052,7 @@
     "wins": 0,
     "form": [
      "12",
+     "12",
      "11",
      "10",
      "14"
@@ -7039,6 +7065,7 @@
     "pos": 16,
     "wins": 0,
     "form": [
+     "14",
      "15",
      "8",
      "19",
@@ -7060,6 +7087,7 @@
     "pos": 18,
     "wins": 0,
     "form": [
+     "16",
      "R",
      "19",
      "12",
@@ -7073,6 +7101,7 @@
     "pos": 19,
     "wins": 0,
     "form": [
+     "17",
      "17",
      "W",
      "15",
@@ -7104,6 +7133,7 @@
     "pos": 22,
     "wins": 0,
     "form": [
+     "18",
      "R",
      "17",
      "R",
@@ -7117,6 +7147,7 @@
     "pos": 23,
     "wins": 0,
     "form": [
+     "R",
      "19",
      "18",
      "W",
@@ -7130,6 +7161,7 @@
     "pos": 24,
     "wins": 0,
     "form": [
+     "19",
      "18",
      "R",
      "18",
@@ -7143,6 +7175,7 @@
     "pos": 25,
     "wins": 0,
     "form": [
+     "15",
      "16",
      "16",
      "20"
@@ -7157,8 +7190,8 @@
     "Andrea Kimi Antonelli",
     "Max Verstappen",
     "George Russell",
-    "Lewis Hamilton",
     "Lando Norris",
+    "Lewis Hamilton",
     "Charles Leclerc",
     "Oscar Piastri",
     "Isack Hadjar",
@@ -7169,7 +7202,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-06T11:23:02.067Z"
+  "updated": "2026-12-07T01:41:22.060Z"
  },
  "SQUADS": {
   "mexico": [
