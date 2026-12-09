@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-08T22:59:29.877Z",
+ "updated": "2026-12-09T07:34:56.889Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Wed 9 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "032c2fd6-3526-4ada-add3-ec06d1f76427",
-      "teams": "Pakistan vs West Indies",
-      "t1": "Pakistan",
-      "t2": "West Indies",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Pakistan Women tour of West Indies, 2026",
-      "ist": "4:00am",
-      "utc": 1796769000000
-     },
      {
       "id": "514bf902-7ce1-47b7-a653-8dff4166ba64",
       "teams": "Australia vs New Zealand",
@@ -6049,7 +6038,7 @@
       "teams": "Pakistan vs West Indies",
       "t1": "Pakistan",
       "t2": "West Indies",
-      "gender": "women",
+      "gender": "men",
       "format": "T20I",
       "venue": "Pakistan Women tour of West Indies, 2026",
       "ist": "11:30pm",
@@ -6860,7 +6849,7 @@
     ]
    }
   ],
-  "updated": "2026-12-08T22:59:26.766Z",
+  "updated": "2026-12-09T07:34:52.781Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7219,7 +7208,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-08T22:59:29.877Z"
+  "updated": "2026-12-09T07:34:56.889Z"
  },
  "SQUADS": {
   "mexico": [
