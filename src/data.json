@@ -5834,45 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-10T12:43:08.098Z",
+ "updated": "2026-12-11T06:21:13.086Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Thu 10 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "8059fd5f-0ff9-4800-8ebc-096ba1b198f1",
-      "teams": "Bangladesh vs South Africa",
-      "t1": "Bangladesh",
-      "t2": "South Africa",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Bangladesh tour of South Africa, 2026",
-      "ist": "9:30pm",
-      "utc": 1796918400000
-     }
-    ]
-   },
-   {
-    "date": "Fri 11 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "717fb4ed-7d62-40d5-94da-58271b76c0a9",
-      "teams": "Pakistan vs West Indies",
-      "t1": "Pakistan",
-      "t2": "West Indies",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Pakistan Women tour of West Indies, 2026",
-      "ist": "4:00am",
-      "utc": 1796941800000
-     }
-    ]
-   },
    {
     "date": "Sat 12 Dec (IST)",
     "series": "International",
@@ -6049,6 +6015,45 @@
       "venue": "England tour of South Africa, 2026-27",
       "ist": "1:30pm",
       "utc": 1797494400000
+     },
+     {
+      "id": "100100b6-6b51-476c-bf30-e4e4dfdd4717",
+      "teams": "Pakistan vs West Indies",
+      "t1": "Pakistan",
+      "t2": "West Indies",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Pakistan Women tour of West Indies, 2026",
+      "ist": "11:30pm",
+      "utc": 1797530400000
+     }
+    ]
+   },
+   {
+    "date": "Fri 18 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "306bccba-98da-4e5f-a3c5-bbab33529fc8",
+      "teams": "Bangladesh vs New Zealand",
+      "t1": "Bangladesh",
+      "t2": "New Zealand",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Bangladesh Women tour of New Zealand 2026",
+      "ist": "7:30am",
+      "utc": 1797559200000
+     },
+     {
+      "id": "43f5f06c-cf99-4e90-a3df-20292580c088",
+      "teams": "Namibia vs Nepal",
+      "t1": "Namibia",
+      "t2": "Nepal",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
+      "ist": "8:45am",
+      "utc": 1797563700000
      }
     ]
    },
@@ -6872,7 +6877,7 @@
     ]
    }
   ],
-  "updated": "2026-12-10T12:43:05.287Z",
+  "updated": "2026-12-11T06:21:10.131Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7231,7 +7236,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-10T12:43:08.098Z"
+  "updated": "2026-12-11T06:21:13.086Z"
  },
  "SQUADS": {
   "mexico": [
