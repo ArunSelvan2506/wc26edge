@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-14T10:24:54.613Z",
+ "updated": "2026-12-15T08:13:00.074Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Tue 15 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "2bb0af35-6f0e-42c2-a751-e538966cae46",
-      "teams": "Bangladesh vs New Zealand",
-      "t1": "Bangladesh",
-      "t2": "New Zealand",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Bangladesh Women tour of New Zealand 2026",
-      "ist": "12:30pm",
-      "utc": 1797318000000
-     },
      {
       "id": "8a9c0cc1-27b6-4fec-97ba-aa7f9439546e",
       "teams": "Pakistan vs West Indies",
@@ -5959,6 +5948,17 @@
       "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
       "ist": "8:45am",
       "utc": 1797563700000
+     },
+     {
+      "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
+      "teams": "Australia vs Sri Lanka",
+      "t1": "Australia",
+      "t2": "Sri Lanka",
+      "gender": "women",
+      "format": "ODI",
+      "venue": "Australia Women tour of Sri Lanka, 2026",
+      "ist": "10:00am",
+      "utc": 1797568200000
      }
     ]
    },
@@ -6027,7 +6027,7 @@
       "teams": "Bangladesh vs New Zealand",
       "t1": "Bangladesh",
       "t2": "New Zealand",
-      "gender": "women",
+      "gender": "men",
       "format": "T20I",
       "venue": "Bangladesh Women tour of New Zealand 2026",
       "ist": "7:30am",
@@ -6855,7 +6855,7 @@
     ]
    }
   ],
-  "updated": "2026-12-14T10:24:50.059Z",
+  "updated": "2026-12-15T08:12:55.687Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7214,7 +7214,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-14T10:24:54.613Z"
+  "updated": "2026-12-15T08:13:00.074Z"
  },
  "SQUADS": {
   "mexico": [
