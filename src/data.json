@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-16T15:45:46.723Z",
+ "updated": "2026-12-16T22:51:49.228Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Wed 16 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "09dba477-11e4-436f-888a-f50d835de2be",
-      "teams": "India vs Sri Lanka",
-      "t1": "India",
-      "t2": "Sri Lanka",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Sri Lanka tour of India, 2026",
-      "ist": "2:00pm",
-      "utc": 1797409800000
-     }
-    ]
-   },
    {
     "date": "Thu 17 Dec (IST)",
     "series": "International",
@@ -6872,7 +6855,7 @@
     ]
    }
   ],
-  "updated": "2026-12-16T15:45:42.389Z",
+  "updated": "2026-12-16T22:51:44.587Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7231,7 +7214,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-16T15:45:46.723Z"
+  "updated": "2026-12-16T22:51:49.228Z"
  },
  "SQUADS": {
   "mexico": [
