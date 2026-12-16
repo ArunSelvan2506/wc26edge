@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-16T04:03:03.859Z",
+ "updated": "2026-12-16T15:45:46.723Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Wed 16 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "2a855e06-1797-4c04-a14b-547b29b7f96d",
-      "teams": "India vs South Africa",
-      "t1": "India",
-      "t2": "South Africa",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "India Women tour of South Africa, 2026",
-      "ist": "1:30pm",
-      "utc": 1797408000000
-     },
      {
       "id": "09dba477-11e4-436f-888a-f50d835de2be",
       "teams": "India vs Sri Lanka",
@@ -6027,7 +6016,7 @@
       "teams": "India vs South Africa",
       "t1": "India",
       "t2": "South Africa",
-      "gender": "women",
+      "gender": "men",
       "format": "T20I",
       "venue": "India Women tour of South Africa, 2026",
       "ist": "5:30pm",
@@ -6055,7 +6044,7 @@
       "teams": "Bangladesh vs New Zealand",
       "t1": "Bangladesh",
       "t2": "New Zealand",
-      "gender": "women",
+      "gender": "men",
       "format": "T20I",
       "venue": "Bangladesh Women tour of New Zealand 2026",
       "ist": "7:30am",
@@ -6883,7 +6872,7 @@
     ]
    }
   ],
-  "updated": "2026-12-16T04:02:59.505Z",
+  "updated": "2026-12-16T15:45:42.389Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7242,7 +7231,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-16T04:03:03.859Z"
+  "updated": "2026-12-16T15:45:46.723Z"
  },
  "SQUADS": {
   "mexico": [
