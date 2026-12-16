@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-15T08:13:00.074Z",
+ "updated": "2026-12-16T04:03:03.859Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Tue 15 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "8a9c0cc1-27b6-4fec-97ba-aa7f9439546e",
-      "teams": "Pakistan vs West Indies",
-      "t1": "Pakistan",
-      "t2": "West Indies",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "Pakistan Women tour of West Indies, 2026",
-      "ist": "11:30pm",
-      "utc": 1797357600000
-     }
-    ]
-   },
    {
     "date": "Wed 16 Dec (IST)",
     "series": "International",
@@ -6032,6 +6015,51 @@
       "venue": "Bangladesh Women tour of New Zealand 2026",
       "ist": "7:30am",
       "utc": 1797818400000
+     }
+    ]
+   },
+   {
+    "date": "Tue 22 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "5fc6291a-72fd-4022-84cc-7e2c9410cc34",
+      "teams": "India vs South Africa",
+      "t1": "India",
+      "t2": "South Africa",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "India Women tour of South Africa, 2026",
+      "ist": "5:30pm",
+      "utc": 1797940800000
+     },
+     {
+      "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
+      "teams": "India vs Sri Lanka",
+      "t1": "India",
+      "t2": "Sri Lanka",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Sri Lanka tour of India, 2026",
+      "ist": "7:00pm",
+      "utc": 1797946200000
+     }
+    ]
+   },
+   {
+    "date": "Wed 23 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "326c2a50-1e06-4aa2-9f59-aff7271fb9c4",
+      "teams": "Bangladesh vs New Zealand",
+      "t1": "Bangladesh",
+      "t2": "New Zealand",
+      "gender": "women",
+      "format": "T20I",
+      "venue": "Bangladesh Women tour of New Zealand 2026",
+      "ist": "7:30am",
+      "utc": 1797991200000
      }
     ]
    },
@@ -6855,7 +6883,7 @@
     ]
    }
   ],
-  "updated": "2026-12-15T08:12:55.687Z",
+  "updated": "2026-12-16T04:02:59.505Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7214,7 +7242,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-15T08:13:00.074Z"
+  "updated": "2026-12-16T04:03:03.859Z"
  },
  "SQUADS": {
   "mexico": [
