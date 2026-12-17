@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-16T22:51:49.228Z",
+ "updated": "2026-12-17T16:13:41.161Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Thu 17 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "180e1d99-7962-4254-87be-4388b6fe7a05",
-      "teams": "Australia vs New Zealand",
-      "t1": "Australia",
-      "t2": "New Zealand",
-      "gender": "men",
-      "format": "Test",
-      "venue": "New Zealand tour of Australia, 2026-27",
-      "ist": "6:00am",
-      "utc": 1797467400000
-     },
      {
       "id": "331337d2-5c24-4478-ad50-298525724c95",
       "teams": "England vs South Africa",
@@ -6032,6 +6021,23 @@
       "venue": "Bangladesh Women tour of New Zealand 2026",
       "ist": "7:30am",
       "utc": 1797991200000
+     }
+    ]
+   },
+   {
+    "date": "Thu 24 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "4378018d-3ba6-4874-b018-1f089118577c",
+      "teams": "India vs Sri Lanka",
+      "t1": "India",
+      "t2": "Sri Lanka",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Sri Lanka tour of India, 2026",
+      "ist": "7:00pm",
+      "utc": 1798119000000
      }
     ]
    },
@@ -6855,7 +6861,7 @@
     ]
    }
   ],
-  "updated": "2026-12-16T22:51:44.587Z",
+  "updated": "2026-12-17T16:13:36.407Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7214,7 +7220,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-16T22:51:49.228Z"
+  "updated": "2026-12-17T16:13:41.161Z"
  },
  "SQUADS": {
   "mexico": [
