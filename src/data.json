@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-17T16:13:41.161Z",
+ "updated": "2026-12-17T20:54:35.062Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Thu 17 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "331337d2-5c24-4478-ad50-298525724c95",
-      "teams": "England vs South Africa",
-      "t1": "England",
-      "t2": "South Africa",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "England tour of South Africa, 2026-27",
-      "ist": "1:30pm",
-      "utc": 1797494400000
-     },
      {
       "id": "100100b6-6b51-476c-bf30-e4e4dfdd4717",
       "teams": "Pakistan vs West Indies",
@@ -6861,7 +6850,7 @@
     ]
    }
   ],
-  "updated": "2026-12-17T16:13:36.407Z",
+  "updated": "2026-12-17T20:54:30.421Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7220,7 +7209,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-17T16:13:41.161Z"
+  "updated": "2026-12-17T20:54:35.062Z"
  },
  "SQUADS": {
   "mexico": [
