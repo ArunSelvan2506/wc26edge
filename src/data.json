@@ -5834,43 +5834,15 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-18T00:08:38.526Z",
+ "updated": "2026-12-18T06:09:21.127Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
    {
-    "date": "Thu 17 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "100100b6-6b51-476c-bf30-e4e4dfdd4717",
-      "teams": "Pakistan vs West Indies",
-      "t1": "Pakistan",
-      "t2": "West Indies",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Pakistan Women tour of West Indies, 2026",
-      "ist": "11:30pm",
-      "utc": 1797530400000
-     }
-    ]
-   },
-   {
     "date": "Fri 18 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "306bccba-98da-4e5f-a3c5-bbab33529fc8",
-      "teams": "Bangladesh vs New Zealand",
-      "t1": "Bangladesh",
-      "t2": "New Zealand",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Bangladesh Women tour of New Zealand 2026",
-      "ist": "7:30am",
-      "utc": 1797559200000
-     },
      {
       "id": "43f5f06c-cf99-4e90-a3df-20292580c088",
       "teams": "Namibia vs Nepal",
@@ -6850,7 +6822,7 @@
     ]
    }
   ],
-  "updated": "2026-12-18T00:08:34.624Z",
+  "updated": "2026-12-18T06:09:17.231Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7209,7 +7181,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-18T00:08:38.526Z"
+  "updated": "2026-12-18T06:09:21.127Z"
  },
  "SQUADS": {
   "mexico": [
