@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-18T22:36:15.496Z",
+ "updated": "2026-12-19T13:48:00.491Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5971,6 +5971,34 @@
       "venue": "Sri Lanka tour of India, 2026",
       "ist": "7:00pm",
       "utc": 1798119000000
+     }
+    ]
+   },
+   {
+    "date": "Sat 26 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "549686c8-e049-479d-8832-a253a3438830",
+      "teams": "England vs South Africa",
+      "t1": "England",
+      "t2": "South Africa",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "England tour of South Africa, 2026-27",
+      "ist": "1:30pm",
+      "utc": 1798272000000
+     },
+     {
+      "id": "5a984dfc-39ac-4833-9d0b-5b080533c12e",
+      "teams": "Australia vs New Zealand",
+      "t1": "Australia",
+      "t2": "New Zealand",
+      "gender": "men",
+      "format": "Test",
+      "venue": "New Zealand tour of Australia, 2026-27",
+      "ist": "5:00pm",
+      "utc": 1798284600000
      }
     ]
    },
@@ -6794,7 +6822,7 @@
     ]
    }
   ],
-  "updated": "2026-12-18T22:36:11.933Z",
+  "updated": "2026-12-19T13:47:56.618Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7153,7 +7181,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-18T22:36:15.496Z"
+  "updated": "2026-12-19T13:48:00.491Z"
  },
  "SQUADS": {
   "mexico": [
