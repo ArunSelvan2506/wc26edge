@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-20T05:51:27.490Z",
+ "updated": "2026-12-20T16:44:24.816Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5843,17 +5843,6 @@
     "date": "Sun 20 Dec (IST)",
     "series": "International",
     "matches": [
-     {
-      "id": "af4c830e-fe09-4841-8ba6-025f022a23c7",
-      "teams": "Namibia vs United Arab Emirates",
-      "t1": "Namibia",
-      "t2": "United Arab Emirates",
-      "gender": "men",
-      "format": "T20I",
-      "venue": "ICC Cricket World Cup Qualifier Play-off 2026",
-      "ist": "8:45am",
-      "utc": 1797736500000
-     },
      {
       "id": "e7871499-496e-456d-95ed-9b9a049563dd",
       "teams": "Pakistan vs West Indies",
@@ -5982,6 +5971,23 @@
       "venue": "India Women tour of South Africa, 2026",
       "ist": "9:30pm",
       "utc": 1798300800000
+     }
+    ]
+   },
+   {
+    "date": "Sun 27 Dec (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "f39855ec-4746-4f00-9de8-f6623a4ee5e6",
+      "teams": "India vs Sri Lanka",
+      "t1": "India",
+      "t2": "Sri Lanka",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "Sri Lanka tour of India, 2026",
+      "ist": "7:00pm",
+      "utc": 1798378200000
      }
     ]
    },
@@ -6805,7 +6811,7 @@
     ]
    }
   ],
-  "updated": "2026-12-20T05:51:23.073Z",
+  "updated": "2026-12-20T16:44:21.113Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7164,7 +7170,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-20T05:51:27.490Z"
+  "updated": "2026-12-20T16:44:24.816Z"
  },
  "SQUADS": {
   "mexico": [
