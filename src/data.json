@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-23T00:58:31.887Z",
+ "updated": "2026-12-23T06:57:44.634Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Wed 23 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "326c2a50-1e06-4aa2-9f59-aff7271fb9c4",
-      "teams": "Bangladesh vs New Zealand",
-      "t1": "Bangladesh",
-      "t2": "New Zealand",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "Bangladesh Women tour of New Zealand 2026",
-      "ist": "7:30am",
-      "utc": 1797991200000
-     }
-    ]
-   },
    {
     "date": "Thu 24 Dec (IST)",
     "series": "International",
@@ -6766,7 +6749,7 @@
     ]
    }
   ],
-  "updated": "2026-12-23T00:58:28.124Z",
+  "updated": "2026-12-23T06:57:40.214Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7125,7 +7108,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-23T00:58:31.887Z"
+  "updated": "2026-12-23T06:57:44.634Z"
  },
  "SQUADS": {
   "mexico": [
