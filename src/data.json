@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-27T04:00:43.007Z",
+ "updated": "2026-12-27T11:33:44.369Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5895,13 +5895,24 @@
     "series": "International",
     "matches": [
      {
+      "id": "ddb979ef-cd30-4152-bed2-630059d364f0",
+      "teams": "England vs South Africa",
+      "t1": "England",
+      "t2": "South Africa",
+      "gender": "men",
+      "format": "T20I",
+      "venue": "England tour of South Africa, 2026-27",
+      "ist": "2:00pm",
+      "utc": 1798965000000
+     },
+     {
       "id": "affb4f81-cc41-41a2-9f77-1ed759008d7c",
       "teams": "India vs Zimbabwe",
       "t1": "India",
       "t2": "Zimbabwe",
       "gender": "men",
       "format": "ODI",
-      "venue": "Eden Gardens, Kolkata",
+      "venue": "Zimbabwe tour of India, 2027",
       "ist": "2:00pm",
       "utc": 1798965000000
      }
@@ -6710,7 +6721,7 @@
     ]
    }
   ],
-  "updated": "2026-12-27T04:00:38.691Z",
+  "updated": "2026-12-27T11:33:40.196Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7069,7 +7080,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-27T04:00:43.007Z"
+  "updated": "2026-12-27T11:33:44.369Z"
  },
  "SQUADS": {
   "mexico": [
