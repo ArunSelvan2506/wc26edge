@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-27T17:44:23.378Z",
+ "updated": "2026-12-29T03:26:33.216Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5898,6 +5898,23 @@
       "venue": "Zimbabwe tour of India, 2027",
       "ist": "2:00pm",
       "utc": 1798965000000
+     }
+    ]
+   },
+   {
+    "date": "Tue 5 Jan (IST)",
+    "series": "International",
+    "matches": [
+     {
+      "id": "98afe783-4363-4def-9252-ab9e891952c5",
+      "teams": "Australia vs New Zealand",
+      "t1": "Australia",
+      "t2": "New Zealand",
+      "gender": "men",
+      "format": "Test",
+      "venue": "New Zealand tour of Australia, 2026-27",
+      "ist": "5:00am",
+      "utc": 1799105400000
      }
     ]
    },
@@ -6704,7 +6721,7 @@
     ]
    }
   ],
-  "updated": "2026-12-27T17:44:20.651Z",
+  "updated": "2026-12-29T03:26:29.622Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7063,7 +7080,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-27T17:44:23.378Z"
+  "updated": "2026-12-29T03:26:33.216Z"
  },
  "SQUADS": {
   "mexico": [
