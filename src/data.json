@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-30T01:08:55.297Z",
+ "updated": "2026-12-30T08:56:38.277Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5912,7 +5912,7 @@
       "t2": "Zimbabwe",
       "gender": "men",
       "format": "ODI",
-      "venue": "Rajiv Gandhi International Stadium, Hyderabad",
+      "venue": "Zimbabwe tour of India, 2027",
       "ist": "2:00pm",
       "utc": 1799224200000
      }
@@ -6704,7 +6704,7 @@
     ]
    }
   ],
-  "updated": "2026-12-30T01:08:52.290Z",
+  "updated": "2026-12-30T08:56:35.033Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7063,7 +7063,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-30T01:08:55.297Z"
+  "updated": "2026-12-30T08:56:38.277Z"
  },
  "SQUADS": {
   "mexico": [
