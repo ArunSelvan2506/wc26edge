@@ -5834,28 +5834,11 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-29T03:26:33.216Z",
+ "updated": "2026-12-30T01:08:55.297Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
   "blocks": [
-   {
-    "date": "Tue 29 Dec (IST)",
-    "series": "International",
-    "matches": [
-     {
-      "id": "a95c896c-a958-4171-bb90-104cf24e9d8a",
-      "teams": "India vs South Africa",
-      "t1": "India",
-      "t2": "South Africa",
-      "gender": "women",
-      "format": "T20I",
-      "venue": "India Women tour of South Africa, 2026",
-      "ist": "9:30pm",
-      "utc": 1798560000000
-     }
-    ]
-   },
    {
     "date": "Wed 30 Dec (IST)",
     "series": "International",
@@ -6721,7 +6704,7 @@
     ]
    }
   ],
-  "updated": "2026-12-29T03:26:29.622Z",
+  "updated": "2026-12-30T01:08:52.290Z",
   "source": "CricketData.org"
  },
  "F1": {
@@ -7080,7 +7063,7 @@
    ]
   },
   "season": 2026,
-  "updated": "2026-12-29T03:26:33.216Z"
+  "updated": "2026-12-30T01:08:55.297Z"
  },
  "SQUADS": {
   "mexico": [
