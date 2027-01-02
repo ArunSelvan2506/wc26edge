@@ -5834,7 +5834,7 @@
   "nov": 10,
   "dec": 11
  },
- "updated": "2026-12-30T22:38:59.971Z",
+ "updated": "2027-01-02T11:55:49.581Z",
  "source": "openfootball (CC0 · free, no key)",
  "LIVE": {},
  "CRICKET": {
@@ -5912,7 +5912,7 @@
       "t2": "Zimbabwe",
       "gender": "men",
       "format": "ODI",
-      "venue": "Wankhede Stadium, Mumbai",
+      "venue": "Zimbabwe tour of India, 2027",
       "ist": "2:00pm",
       "utc": 1799483400000
      }
@@ -6687,7 +6687,7 @@
     ]
    }
   ],
-  "updated": "2026-12-30T22:38:56.043Z",
+  "updated": "2027-01-02T11:55:49.003Z",
   "source": "CricketData.org"
  },
  "F1": {
